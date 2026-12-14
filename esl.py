@@ -191,7 +191,7 @@ def compare(df, idcol, col, ws, h, pair_id, pair_label):
 # Independent verification workflow: never modifies either uploaded workbook.
 mode = st.sidebar.radio("Choose workflow", ["Bulk mark transfer", "Verify uploaded marks"])
 if mode == "Verify uploaded marks":
-    st.subheader("Verify marks already uploaded to RAS")
+    st.subheader("Verify marks already uploaded to AS")
     st.write("Upload one Blackboard export and one AS workbook. Compare student IDs and marks without changing either file.")
     verify_bb = st.file_uploader("Blackboard source marks", type=["xls", "xlsx", "csv", "tsv"], key="verify_bb")
     verify_ras = st.file_uploader("RAS marks to check", type=["xlsx"], key="verify_ras")
