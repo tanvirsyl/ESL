@@ -192,7 +192,7 @@ def compare(df, idcol, col, ws, h, pair_id, pair_label):
 mode = st.sidebar.radio("Choose workflow", ["Bulk mark transfer", "Verify uploaded marks"])
 if mode == "Verify uploaded marks":
     st.subheader("Verify marks already uploaded to RAS")
-    st.write("Upload one Blackboard export and one RAS workbook. Compare student IDs and marks without changing either file.")
+    st.write("Upload one Blackboard export and one AS workbook. Compare student IDs and marks without changing either file.")
     verify_bb = st.file_uploader("Blackboard source marks", type=["xls", "xlsx", "csv", "tsv"], key="verify_bb")
     verify_ras = st.file_uploader("RAS marks to check", type=["xlsx"], key="verify_ras")
     if not verify_bb or not verify_ras:
@@ -257,7 +257,7 @@ if mode == "Verify uploaded marks":
 bb_files = st.file_uploader("1. Upload Blackboard exports", type=["xls", "xlsx", "csv", "tsv"], accept_multiple_files=True)
 ras_files = st.file_uploader("2. Upload RAS workbooks", type=["xlsx"], accept_multiple_files=True)
 if not bb_files or not ras_files:
-    st.info("Upload at least one Blackboard export and one RAS workbook.")
+    st.info("Upload at least one Blackboard export and one AS workbook.")
     st.stop()
 
 bbs, rass = {}, {}
