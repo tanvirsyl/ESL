@@ -12,7 +12,7 @@ from openpyxl import load_workbook
 from openpyxl.styles import PatternFill
 
 st.set_page_config(page_title="ESL Bulk Mark Transfer", layout="wide")
-st.title("ESL | Bulk Blackboard to RAS Mark Transfer")
+st.title("ESL | Bulk Blackboard to AS Mark Transfer")
 st.caption("Compare by Student ID, diagnose unmatched records, and approve each change before downloading copies.")
 
 # Fixed footer remains visible in both application workflows.
